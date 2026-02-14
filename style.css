@@ -1,0 +1,144 @@
+/* General Reset & Body */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 320px;
+  background-color: #121212; /* Dark background like Spotify/YouTube */
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 16px;
+}
+
+/* Typography */
+h3 {
+  font-size: 18px;
+  margin-bottom: 16px;
+  font-weight: 700;
+  color: #1db954; /* Spotify Green accent color */
+  text-align: center;
+}
+
+h4 {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #b3b3b3;
+  margin: 20px 0 10px 0;
+  border-bottom: 1px solid #333;
+  padding-bottom: 5px;
+}
+
+/* Control Buttons */
+.controls {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s ease, background-color 0.2s;
+  font-size: 14px;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+#btnMarkStart {
+  background-color: #333;
+  color: white;
+  border: 1px solid #555;
+}
+
+#btnMarkStart:hover {
+  background-color: #444;
+  border-color: #fff;
+}
+
+#btnMarkEnd {
+  background-color: #1db954; /* Primary Action Green */
+  color: black;
+}
+
+#btnMarkEnd:hover {
+  background-color: #1ed760;
+}
+
+/* Status Indicator */
+#status {
+  text-align: center;
+  font-size: 12px;
+  color: #b3b3b3;
+  margin-top: 10px;
+  height: 16px; /* Prevents jumping when text appears */
+}
+
+/* Playlist Container */
+#playlist {
+  max-height: 250px;
+  overflow-y: auto; /* Allow scrolling if list gets long */
+  margin-top: 10px;
+}
+
+/* Scrollbar styling */
+#playlist::-webkit-scrollbar {
+  width: 6px;
+}
+#playlist::-webkit-scrollbar-thumb {
+  background-color: #444;
+  border-radius: 3px;
+}
+
+/* Individual Segment Card */
+.segment {
+  background-color: #181818;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.segment:hover {
+  background-color: #282828;
+  border-color: #444;
+}
+
+.segment-title {
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 4px;
+}
+
+.segment-time {
+  font-size: 11px;
+  color: #b3b3b3;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Little "Play" icon using CSS */
+.play-icon {
+  width: 0; 
+  height: 0; 
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 8px solid #1db954;
+}
